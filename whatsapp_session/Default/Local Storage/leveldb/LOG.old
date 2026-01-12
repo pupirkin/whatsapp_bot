@@ -1,0 +1,6 @@
+2026/01/09-17:17:35.404 1e00 Reusing MANIFEST C:\Users\96514502\PycharmProjects\whatsapp\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/01/09-17:17:35.413 1e00 Recovering log #8
+2026/01/09-17:17:35.416 1e00 Reusing old log C:\Users\96514502\PycharmProjects\whatsapp\whatsapp_session\Default\Local Storage\leveldb/000008.log 
+2026/01/09-17:24:36.607 e90 Level-0 table #12: started
+2026/01/09-17:24:36.619 e90 Level-0 table #12: 16014 bytes OK
+2026/01/09-17:24:36.622 e90 Delete type=0 #8

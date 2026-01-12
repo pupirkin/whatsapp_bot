@@ -1,0 +1,17 @@
+2026/01/10-22:42:48.177 1ad8 Reusing MANIFEST C:\Users\96514502\PycharmProjects\whatsapp\sessions\session_1\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/10-22:42:48.177 1ad8 Recovering log #176
+2026/01/10-22:42:48.190 1ad8 Reusing old log C:\Users\96514502\PycharmProjects\whatsapp\sessions\session_1\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000176.log 
+2026/01/10-22:42:48.604 42c0 Level-0 table #183: started
+2026/01/10-22:42:48.611 42c0 Level-0 table #183: 500260 bytes OK
+2026/01/10-22:42:48.612 42c0 Delete type=0 #176
+2026/01/10-22:42:48.612 42c0 Manual compaction at level-0 from '\x008\x00\x00\x00' @ 72057594037927935 : 1 .. '\x009\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/10-22:42:48.663 1ad8 Compacting 1@1 + 3@2 files
+2026/01/10-22:42:48.706 1ad8 Generated table #184@1: 56510 keys, 2237675 bytes
+2026/01/10-22:42:48.733 1ad8 Generated table #185@1: 39899 keys, 2181203 bytes
+2026/01/10-22:42:48.742 1ad8 Generated table #186@1: 19464 keys, 435778 bytes
+2026/01/10-22:42:48.742 1ad8 Compacted 1@1 + 3@2 files => 4854656 bytes
+2026/01/10-22:42:48.742 1ad8 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/01/10-22:42:48.743 1ad8 Delete type=2 #178
+2026/01/10-22:42:48.743 1ad8 Delete type=2 #179
+2026/01/10-22:42:48.743 1ad8 Delete type=2 #180
+2026/01/10-22:42:48.743 1ad8 Delete type=2 #183
